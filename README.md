@@ -1,4 +1,4 @@
 # Ewen Porcher--Louvel
-Les Misérables : Wikipédia (non) ; 
-J'accuse : A venir ; 
-Germinal : A venir ; 
+Les Misérables : Wikipédia (non) ; \n
+J'accuse : A venir ; \n
+Germinal : A venir ; \n
